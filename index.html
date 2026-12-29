@@ -3,44 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>InternGuide - Internship Assistant</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <title>InternGuide | Internship Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <div class="chat-container">
 
-        <div class="header">
+        <header class="header">
             <div class="logo">InternGuide</div>
             <div class="tagline">Your Personal Internship Assistant</div>
-        </div>
+        </header>
 
-        <div class="welcome">
+        <section class="welcome">
             <h2>Welcome, Future Professional!</h2>
-            <p>I'm here to help you explore internships, prepare applications and grow your career.</p>
-        </div>
+            <p>
+                I'm here to help you explore internships,
+                prepare applications and grow your career.
+            </p>
+        </section>
 
         <div id="chat-box">
+
             <div class="bot-message">
                 Hello! Welcome to InternGuide.
-                Ask me anything about internships, resumes, applications or interviews!
+                Ask me anything about internships,
+                resumes, applications or interviews!
             </div>
+
         </div>
 
         <div class="input-area">
-            <input type="text" id="user-input"
-                   placeholder="Ask your internship-related question...">
 
-            <button onclick="sendMessage()">Send</button>
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask your internship-related question..."
+                autocomplete="off"
+            >
+
+            <button id="send-button">Send</button>
+
         </div>
 
-        <div class="footer">
+        <footer class="footer">
             InternGuide • Your journey starts here
-        </div>
+        </footer>
 
     </div>
 
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
