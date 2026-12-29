@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #edf1f7, #dce5f0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.chat-container {
+    width: 90%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(23, 43, 77, 0.15);
+    border: 1px solid #e2e8f0;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #172B4D;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    color: #B18B42;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.welcome {
+    background: #172B4D;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border-bottom: 4px solid #D6B66D;
+}
+
+.welcome h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #e0e7f0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#chat-box {
+    height: 300px;
+    overflow-y: auto;
+    background: #f4f6fa;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #e3e8f0;
+}
+
+.bot-message, .user-message {
+    padding: 12px 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    max-width: 85%;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.bot-message {
+    background: #e4eaf3;
+    color: #172B4D;
+    margin-right: auto;
+}
+
+.user-message {
+    background: #172B4D;
+    color: #ffffff;
+    margin-left: auto;
+    text-align: right;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #D6B66D;
+    box-shadow: 0 0 5px rgba(214, 182, 109, 0.4);
+}
+
+button {
+    padding: 12px 20px;
+    background: #172B4D;
+    color: #D6B66D;
+    border: 1px solid #D6B66D;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #D6B66D;
+    color: #172B4D;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 18px;
+    color: #8a94a6;
+    font-size: 12px;
+}
